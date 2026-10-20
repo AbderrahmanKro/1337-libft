@@ -14,16 +14,18 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	char	*last;
+	char			*last;
+	unsigned char	uc;
 
 	last = NULL;
+	uc = (unsigned char)c;
 	while (*s)
 	{
-		if (*s == (char)c)
+		if ((unsigned char)*s == uc)
 			last = (char *)s;
 		s++;
 	}
-	if ((char)c == '\0')
+	if (uc == '\0')
 		return ((char *)s);
 	return (last);
 }
