@@ -6,16 +6,17 @@
 /*   By: ael-hair <ael-hair@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 12:16:22 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/19 12:50:13 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/10/20 12:21:25 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 # include <stdlib.h>
+# include <limits.h>
 
 void	ft_bzero(void *s, size_t n);
-int		ft_atoi(const char *str);
+int     atoi(const char *nptr);
 int		ft_isalpha(int c);
 int		ft_isdigit(int c);
 int		ft_isalnum(int c);
