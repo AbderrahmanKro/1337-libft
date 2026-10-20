@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 12:16:22 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/20 16:56:40 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/10/20 17:00:15 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,6 +49,7 @@ void    ft_putstr_fd(char *s, int fd);
 void    ft_putendl_fd(char *s, int fd);
 void    ft_putnbr_fd(int n, int fd);
 t_list  *ft_lstnew(void *content);
+void    ft_lstadd_front(t_list **lst, t_list *new);
 
 typedef struct s_list
 {
