@@ -14,14 +14,14 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	unsigned char	*ptr;
+	unsigned char	*str;
 	size_t			i;
 
 	i = 0;
-	ptr = (unsigned char *)s;
+	str = s;
 	while (i < n)
 	{
-		ptr[i] = (unsigned char)c;
+		str[i] = (unsigned char)c;
 		i++;
 	}
 	return (s);
