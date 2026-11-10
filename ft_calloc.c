@@ -6,17 +6,17 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 13:12:26 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:09:43 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:25:54 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void *ft_calloc(size_t nmemb, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
-    void    *tmp;
+	void	*tmp;
 
-    if (size == 0 || nmemb == 0)
+	if (size == 0 || nmemb == 0)
 	{
 		tmp = malloc(1);
 		if (!tmp)

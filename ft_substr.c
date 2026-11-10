@@ -6,31 +6,31 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/16 15:14:47 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:10:16 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:07:09 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char    *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-    size_t i;
-    char *str;
+	size_t	i;
+	char	*str;
 
-    if (!s)
-        return (NULL);
-    if (start > ft_strlen(s))
-        return (ft_strdup(""));
-    if (len > ft_strlen(s + start))
-        len = ft_strlen(s + start);
-    str = ft_calloc(len + 1, sizeof(char));
-    if (!str)
-        return (NULL);
-    i = 0;
-    while (i < len)
-    {
-        str[i] = s[start + i];
-        i++;
-    }
-    return (str);    
+	if (!s)
+		return (NULL);
+	if (start > ft_strlen(s))
+		return (ft_strdup(""));
+	if (len > ft_strlen(s + start))
+		len = ft_strlen(s + start);
+	str = ft_calloc(len + 1, sizeof(char));
+	if (!str)
+		return (NULL);
+	i = 0;
+	while (i < len)
+	{
+		str[i] = s[start + i];
+		i++;
+	}
+	return (str);
 }

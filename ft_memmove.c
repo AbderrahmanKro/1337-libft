@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 15:01:02 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:09:52 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:08:11 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	unsigned char	*tmpdest;
+	unsigned char		*tmpdest;
 	const unsigned char	*tmpsrc;
 
 	if (dest == src)
@@ -28,7 +28,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	while (n > 0)
 	{
 		n--;
-		d[n] = s[n];
+		tmpdest[n] = tmpsrc[n];
 	}
 	return (dest);
 }

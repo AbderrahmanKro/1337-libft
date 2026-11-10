@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 12:09:33 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:09:41 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:35:54 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	ft_atoi(const char *str)
 	i = 0;
 	sign = 1;
 	res = 0;
-	while ((str[i] >= 9 && str[i] <= 13 || str[i] == ' '))
+	while ((str[i] >= 9 && str[i] <= 13) || str[i] == ' ')
 		i++;
 	if (str[i] == '-' || str[i] == '+')
 	{
@@ -33,7 +33,7 @@ int	ft_atoi(const char *str)
 	{
 		res = (res * 10) + (str[i] - '0');
 		i++;
-        if (res > (LONG_MAX - (str[i] - '0')) / 10 && sign == 1)
+		if (res > (LONG_MAX - (str[i] - '0')) / 10 && sign == 1)
 			return (-1);
 		if (res > (LONG_MAX - (str[i] - '0')) / 10 && sign == -1)
 			return (0);

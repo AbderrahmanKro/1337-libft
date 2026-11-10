@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 12:48:28 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:09:58 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:30:42 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,7 @@ static size_t	count_words(char const *s, char c)
 	}
 	return (count);
 }
+
 static void	free_all(char **arr, size_t count)
 {
 	while (count > 0)

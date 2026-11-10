@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 14:54:14 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/10/21 18:09:51 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/10 10:08:04 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	unsigned char	*tmpdest;
+	unsigned char		*tmpdest;
 	const unsigned char	*tmpsrc;
-	size_t			i;
+	size_t				i;
 
 	if (dest == src && !dest)
 		return (dest);
