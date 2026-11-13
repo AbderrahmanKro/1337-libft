@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:02:13 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/11/10 10:06:30 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/13 16:03:53 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
 	unsigned int	i;
 
+	if (!s || !f)
+		return ;
 	i = 0;
 	while (s[i])
 	{

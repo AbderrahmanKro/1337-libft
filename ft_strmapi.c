@@ -6,7 +6,7 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 13:54:07 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/11/10 10:06:49 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/13 16:07:23 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	unsigned int	i;
 	char			*res;
 
+    //TODO: handle s = NULL && f = NULL
 	res = malloc((ft_strlen(s) + 1) * sizeof(char));
 	if (!res)
 		return (NULL);

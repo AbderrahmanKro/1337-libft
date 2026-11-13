@@ -6,12 +6,14 @@
 /*   By: ael-hair <ael-hair@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 12:09:33 by ael-hair          #+#    #+#             */
-/*   Updated: 2026/11/10 10:35:54 by ael-hair         ###   ########.fr       */
+/*   Updated: 2026/11/13 16:11:44 by ael-hair         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+
+// chech if atoi segf if s == NULL 
 int	ft_atoi(const char *str)
 {
 	int	i;
