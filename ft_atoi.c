@@ -12,13 +12,18 @@
 
 #include "libft.h"
 
+static int	overflow_value(int sign)
+{
+	if (sign == 1)
+		return (-1);
+	return (0);
+}
 
-// chech if atoi segf if s == NULL 
 int	ft_atoi(const char *str)
 {
-	int	i;
-	int	sign;
-	int	res;
+	int		i;
+	int		sign;
+	long	res;
 
 	i = 0;
 	sign = 1;
@@ -33,12 +38,10 @@ int	ft_atoi(const char *str)
 	}
 	while (ft_isdigit(str[i]))
 	{
+		if (res > (LONG_MAX - (str[i] - '0')) / 10)
+			return (overflow_value(sign));
 		res = (res * 10) + (str[i] - '0');
 		i++;
-		if (res > (LONG_MAX - (str[i] - '0')) / 10 && sign == 1)
-			return (-1);
-		if (res > (LONG_MAX - (str[i] - '0')) / 10 && sign == -1)
-			return (0);
 	}
 	return (res * sign);
 }

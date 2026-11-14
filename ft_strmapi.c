@@ -17,14 +17,15 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	unsigned int	i;
 	char			*res;
 
-    //TODO: handle s = NULL && f = NULL
-	res = malloc((ft_strlen(s) + 1) * sizeof(char));
+	if (!s || !f)
+		return (NULL);
+	res = malloc(ft_strlen(s) + 1);
 	if (!res)
 		return (NULL);
 	i = 0;
-	while (i < ft_strlen(s))
+	while (s[i])
 	{
-		res[i] = (*f)(i, s[i]);
+		res[i] = f(i, s[i]);
 		i++;
 	}
 	res[i] = '\0';
